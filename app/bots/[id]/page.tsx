@@ -6,7 +6,12 @@ import { motion } from "framer-motion";
 import PageTransition from "@/components/PageTransition";
 import Footer from "@/components/Footer";
 import styles from "../../Home.module.css";
-import { ArrowLeft, ExternalLink } from "lucide-react";
+import { ArrowLeft, ExternalLink, CreditCard, Cloud } from "lucide-react";
+
+const iconMap: Record<string, React.ComponentType<{ className?: string; size?: number }>> = {
+    CreditCard,
+    Cloud,
+};
 
 export default function BotDetail() {
     const { id } = useParams();
@@ -23,6 +28,8 @@ export default function BotDetail() {
             </div>
         );
     }
+
+    const IconComponent = iconMap[bot.iconName] || CreditCard;
 
     return (
         <PageTransition>
@@ -42,12 +49,18 @@ export default function BotDetail() {
                         <div style={{ display: 'flex', alignItems: 'center', gap: '30px', marginBottom: '30px' }}>
                             <motion.div
                                 className="glass"
-                                style={{ fontSize: '4rem', padding: '30px', borderRadius: '30px' }}
+                                style={{ 
+                                    padding: '30px', 
+                                    borderRadius: '30px',
+                                    display: 'flex',
+                                    alignItems: 'center',
+                                    justifyContent: 'center'
+                                }}
                                 initial={{ scale: 0.8, opacity: 0 }}
                                 animate={{ scale: 1, opacity: 1 }}
                                 transition={{ type: "spring", stiffness: 200, damping: 15 }}
                             >
-                                {bot.icon}
+                                <IconComponent className="text-primary" size={64} />
                             </motion.div>
                             <div>
                                 <motion.span

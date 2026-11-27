@@ -4,29 +4,29 @@ import { motion } from "framer-motion";
 import PageTransition from "@/components/PageTransition";
 import Footer from "@/components/Footer";
 import styles from "../Home.module.css";
-import { Shield, Zap, Cpu, Users } from "lucide-react";
+import { Lock, TrendingUp, Zap, Shield } from "lucide-react";
 
 export default function About() {
     const features = [
         {
+            icon: <Lock className="w-8 h-8 text-primary" />,
+            title: "Automated Member Gating",
+            description: "Automatically grant and revoke VIP channel access based on subscription status. No manual invite links, no expired members lingering — your paid community stays secure 24/7."
+        },
+        {
+            icon: <TrendingUp className="w-8 h-8 text-secondary" />,
+            title: "Reduce Churn & Recover Revenue",
+            description: "Send automated expiry reminders, offer 1-hour trial extensions, and run targeted win-back campaigns for lapsed subscribers — all from your Admin Panel."
+        },
+        {
+            icon: <Zap className="w-8 h-8 text-accent" />,
+            title: "Built for Paid Telegram Communities",
+            description: "Whether you run a premium investment group, fitness coaching channel, or exclusive content community, PayBot handles payments, renewals, and member lifecycle end-to-end."
+        },
+        {
             icon: <Shield className="w-8 h-8 text-primary" />,
-            title: "Secure & Reliable",
-            description: "Our bots are built with security at the core, ensuring your data and community remain protected 24/7."
-        },
-        {
-            icon: <Zap className="w-8 h-8 text-secondary" />,
-            title: "Lightning Fast",
-            description: "Optimized performance and high-speed execution for seamless user interactions and automation."
-        },
-        {
-            icon: <Cpu className="w-8 h-8 text-accent" />,
-            title: "Advanced AI",
-            description: "Leveraging state-of-the-art AI models to provide intelligent responses and complex task automation."
-        },
-        {
-            icon: <Users className="w-8 h-8 text-primary" />,
-            title: "Scalable Solutions",
-            description: "Engineered to handle thousands of concurrent users without compromising on speed or reliability."
+            title: "Scalable & Secure",
+            description: "Engineered to handle thousands of concurrent subscribers with enterprise-grade uptime and transaction security. Your data and payments remain protected around the clock."
         }
     ];
 
@@ -41,11 +41,11 @@ export default function About() {
                         transition={{ duration: 0.8 }}
                     >
                         <h1 className={styles.heroTitle}>
-                            About <span className="text-gradient">Makylegacy</span>
+                            Monetize Your <span className="text-gradient">Telegram Community</span>
                         </h1>
                         <p className={styles.heroSubtitle}>
-                            We are a team of expert developers dedicated to pushing the boundaries of Telegram automation.
-                            Our mission is to provide premium, high-performance bot solutions for businesses and communities worldwide.
+                            We build premium automation for creators and agencies who monetize private Telegram channels.
+                            Our bots handle subscription payments, automated VIP gating, renewals, giveaways, and referral programs — so you can focus on content, not manual admin work.
                         </p>
                     </motion.div>
                 </section>

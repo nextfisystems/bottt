@@ -104,9 +104,15 @@ export default function Pricing() {
                                         </li>
                                     ))}
                                 </ul>
-                                <button className={tier.highlight ? styles.btnPrimary : styles.btnSecondary} style={{ marginTop: 'auto', width: '100%' }}>
+                                <a 
+                                    href="https://t.me/PayBotSetup_bot" 
+                                    target="_blank" 
+                                    rel="noopener noreferrer"
+                                    className={tier.highlight ? styles.btnPrimary : styles.btnSecondary} 
+                                    style={{ marginTop: 'auto', width: '100%', textAlign: 'center', textDecoration: 'none' }}
+                                >
                                     Get Started
-                                </button>
+                                </a>
                             </motion.div>
                         ))}
                     </div>
